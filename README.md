@@ -125,7 +125,7 @@ Explore the live, interactive enterprise dashboard deployed on GitHub Pages:
 
 ## About the Author
 
-**Ashokkumar S**  
+**Ashok Kumar S**  
 *Associate Product Manager · Product Analyst · Ex-Personal Banker (DBS Bank)*  
 Specializing in fintech operations, retail banking compliance, enterprise workflows, and digital platform design.
 
